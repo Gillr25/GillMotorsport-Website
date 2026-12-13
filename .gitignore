@@ -1,0 +1,8 @@
+# Original full-size photos: not used by the site (web copies live in img/)
+Images/
+
+# Test and editor leftovers
+_preview-*.html
+.vscode/
+Thumbs.db
+desktop.ini
